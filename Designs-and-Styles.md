@@ -1,6 +1,6 @@
 # Designs and styles
 
-**76 designs, each with several styles,** picked in [The Dice Trails Window](The-Dice-Trails-Window) by first choosing a category from a dropdown (Elements, Damage Types, Magic, Light & Stars, Nature, Stone & Steel, Classes, Species, Backgrounds, or an image of your own) and then clicking one of the buttons for the designs in it.
+**76 designs, each with several styles,** picked in [The Dice Trails Window](The-Dice-Trails-Window) by first choosing a category from a dropdown (Elements, Damage Types, Magic, Light & Stars, "Nature, Stone & Steel", Classes, Species, Backgrounds, or an image of your own) and then clicking one of the buttons for the designs in it.
 
 15 are the damage type trails, 13 are made for the D&D classes, 12 for the D&D species and 16 for the D&D backgrounds; their styles include subclass, lineage and ancestry names (Battle Smith, Eldritch Knight, Wood Elf, Storm Giant, ...).
 
