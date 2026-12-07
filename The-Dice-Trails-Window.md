@@ -6,7 +6,7 @@ With a token selected that you own (the GM owns them all) it opens on that chara
 
 ## Designs and styles
 
-There are **76 designs, each with several styles**. Pick a category from the dropdown (Elements, Damage Types, Magic, Light & Stars, Nature, Stone & Steel, Classes, Species, Backgrounds, or an image of your own), then click one of the buttons for the designs in it.
+There are **76 designs, each with several styles**. Pick a category from the dropdown (Elements, Damage Types, Magic, Light & Stars, "Nature, Stone & Steel", Classes, Species, Backgrounds, or an image of your own), then click one of the buttons for the designs in it.
 
 15 are the [damage type trails](Damage-Type-Trails) (category *Damage Types*), 13 are made for the D&D classes, 12 for the D&D species and 16 for the D&D backgrounds; their styles include subclass, lineage and ancestry names (Battle Smith, Eldritch Knight, Wood Elf, Storm Giant, ...). An image of your own is described [below](The-Dice-Trails-Window#your-own-image-as-a-layer).
 
